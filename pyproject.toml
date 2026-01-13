@@ -1,5 +1,5 @@
 [project]
-name = "investor-agent"
+name = "iflow-mcp_ferdousbhai_investor-agent"
 dynamic = ["version"]
 description = "A Model Context Protocol server for an investor agent"
 readme = "README.md"
